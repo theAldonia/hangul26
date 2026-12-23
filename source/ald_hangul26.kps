@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Package>
+  <System>
+    <KeymanDeveloperVersion>18.0.0.0</KeymanDeveloperVersion>
+    <FileVersion>7.0</FileVersion>
+  </System>
+  <Options>
+    <ReadMeFile>readme.htm</ReadMeFile>
+    <WelcomeFile>welcome.htm</WelcomeFile>
+    <FollowKeyboardVersion />
+  </Options>
+  <StartMenu>
+    <Folder />
+    <Items />
+  </StartMenu>
+  <Info>
+    <Version URL="">1.1.0</Version>
+    <Name URL="">Aldonia Hangul 26</Name>
+    <Copyright URL="">Copyright (c) 2026 Aldonia</Copyright>
+    <Description URL="">Phonetic QWERTY Hangul keyboard with dedicated consonants, one-shot Y and English mode.</Description>
+  </Info>
+  <Files>
+    <File>
+      <Name>..\build\ald_hangul26.kmx</Name>
+      <Description>ald_hangul26.kmx</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.kmx</FileType>
+    </File>
+    <File>
+      <Name>..\build\ald_hangul26.js</Name>
+      <Description>ald_hangul26.js</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.js</FileType>
+    </File>
+    <File>
+      <Name>..\build\ald_hangul26.kvk</Name>
+      <Description>ald_hangul26.kvk</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.kvk</FileType>
+    </File>
+    <File>
+      <Name>readme.htm</Name>
+      <Description>readme.htm</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.htm</FileType>
+    </File>
+    <File>
+      <Name>welcome.htm</Name>
+      <Description>welcome.htm</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.htm</FileType>
+    </File>
+  </Files>
+  <Keyboards>
+    <Keyboard>
+      <Name>Aldonia Hangul 26</Name>
+      <ID>ald_hangul26</ID>
+      <Version>1.1.0</Version>
+      <Languages>
+        <Language ID="ko">Korean</Language>
+      </Languages>
+    </Keyboard>
+  </Keyboards>
+  <Strings />
+</Package>

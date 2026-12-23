@@ -1,0 +1,9 @@
+PASS: 11,172 modern Hangul syllables generated from actual KMN rules.
+PASS: 19 targeted cases (Y, medial, cluster, resyllabification, backspace).
+PASS: 35,000 randomized key events against original replay behavior.
+PASS: 52 English letters and 42 US number/punctuation characters, hardware and touch.
+PASS: five layers on both phone and tablet; custom keys mapped; KPS/KVKS XML well formed.
+NOTE: This is a restricted rule interpreter, NOT a Keyman compiler or device test.
+PASS: Enhanced browser preview JavaScript syntax (Node.js).
+PASS: Chromium mobile-viewport interaction: sample, keyboard input, one-shot Y, compound vowel, undo, English, shifted US symbols, language switching; no uncaught errors.
+BLOCKED: official kmc not installed; npm registry DNS unavailable in the creation environment. No KMX/JS/KMP compilation or real Keyman installation verified.

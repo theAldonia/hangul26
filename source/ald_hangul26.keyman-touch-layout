@@ -1,0 +1,2764 @@
+{
+  "phone": {
+    "displayUnderlying": false,
+    "layer": [
+      {
+        "id": "default",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {
+                "id": "T_H_0031",
+                "text": "1"
+              },
+              {
+                "id": "T_H_0032",
+                "text": "2"
+              },
+              {
+                "id": "T_H_0033",
+                "text": "3"
+              },
+              {
+                "id": "T_H_0034",
+                "text": "4"
+              },
+              {
+                "id": "T_H_0035",
+                "text": "5"
+              },
+              {
+                "id": "T_H_0036",
+                "text": "6"
+              },
+              {
+                "id": "T_H_0037",
+                "text": "7"
+              },
+              {
+                "id": "T_H_0038",
+                "text": "8"
+              },
+              {
+                "id": "T_H_0039",
+                "text": "9"
+              },
+              {
+                "id": "T_H_0030",
+                "text": "0"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {
+                "id": "T_H_Q",
+                "text": "ㄲ",
+                "hint": "Q"
+              },
+              {
+                "id": "T_H_W",
+                "text": "ㅡ",
+                "hint": "W"
+              },
+              {
+                "id": "T_H_E",
+                "text": "ㅓ",
+                "hint": "E"
+              },
+              {
+                "id": "T_H_R",
+                "text": "ㄸ",
+                "hint": "R"
+              },
+              {
+                "id": "T_H_T",
+                "text": "ㅌ",
+                "hint": "T"
+              },
+              {
+                "id": "T_H_Y",
+                "text": "Y",
+                "hint": "Y",
+                "sp": 8
+              },
+              {
+                "id": "T_H_U",
+                "text": "ㅜ",
+                "hint": "U"
+              },
+              {
+                "id": "T_H_I",
+                "text": "ㅣ",
+                "hint": "I"
+              },
+              {
+                "id": "T_H_O",
+                "text": "ㅗ",
+                "hint": "O"
+              },
+              {
+                "id": "T_H_P",
+                "text": "ㅍ",
+                "hint": "P"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {
+                "id": "T_H_A",
+                "text": "ㅏ",
+                "hint": "A",
+                "pad": 50
+              },
+              {
+                "id": "T_H_S",
+                "text": "ㅅ",
+                "hint": "S"
+              },
+              {
+                "id": "T_H_D",
+                "text": "ㄷ",
+                "hint": "D"
+              },
+              {
+                "id": "T_H_F",
+                "text": "ㅃ",
+                "hint": "F"
+              },
+              {
+                "id": "T_H_G",
+                "text": "ㄱ",
+                "hint": "G"
+              },
+              {
+                "id": "T_H_H",
+                "text": "ㅎ",
+                "hint": "H"
+              },
+              {
+                "id": "T_H_J",
+                "text": "ㅈ",
+                "hint": "J"
+              },
+              {
+                "id": "T_H_K",
+                "text": "ㅋ",
+                "hint": "K"
+              },
+              {
+                "id": "T_H_L",
+                "text": "ㄹ",
+                "hint": "L"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {
+                "id": "T_H_SHIFT",
+                "text": "*Shift*",
+                "sp": 1,
+                "width": 150
+              },
+              {
+                "id": "T_H_Z",
+                "text": "ㅉ",
+                "hint": "Z"
+              },
+              {
+                "id": "T_H_X",
+                "text": "ㅆ",
+                "hint": "X"
+              },
+              {
+                "id": "T_H_C",
+                "text": "ㅊ",
+                "hint": "C"
+              },
+              {
+                "id": "T_H_V",
+                "text": "ㅇ",
+                "hint": "V"
+              },
+              {
+                "id": "T_H_B",
+                "text": "ㅂ",
+                "hint": "B"
+              },
+              {
+                "id": "T_H_N",
+                "text": "ㄴ",
+                "hint": "N"
+              },
+              {
+                "id": "T_H_M",
+                "text": "ㅁ",
+                "hint": "M"
+              },
+              {
+                "id": "K_BKSP",
+                "text": "*BkSp*",
+                "sp": 1,
+                "width": 150
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "key": [
+              {
+                "id": "T_H_0060",
+                "text": "`"
+              },
+              {
+                "id": "T_H_002D",
+                "text": "-"
+              },
+              {
+                "id": "T_H_003D",
+                "text": "="
+              },
+              {
+                "id": "T_H_005B",
+                "text": "["
+              },
+              {
+                "id": "T_H_005D",
+                "text": "]"
+              },
+              {
+                "id": "T_H_005C",
+                "text": "\\"
+              },
+              {
+                "id": "T_H_003B",
+                "text": ";"
+              },
+              {
+                "id": "T_H_0027",
+                "text": "'"
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "key": [
+              {
+                "id": "K_LOPT",
+                "text": "*Menu*",
+                "sp": 1,
+                "width": 85
+              },
+              {
+                "id": "T_ENGLISH",
+                "text": "ABC",
+                "sp": 1,
+                "width": 120
+              },
+              {
+                "id": "T_H_002C",
+                "text": ","
+              },
+              {
+                "id": "K_SPACE",
+                "text": "한글",
+                "width": 280
+              },
+              {
+                "id": "T_H_002E",
+                "text": "."
+              },
+              {
+                "id": "T_H_002F",
+                "text": "/"
+              },
+              {
+                "id": "K_ENTER",
+                "text": "*Enter*",
+                "sp": 1,
+                "width": 120
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "yglide",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {
+                "id": "T_H_0031",
+                "text": "1"
+              },
+              {
+                "id": "T_H_0032",
+                "text": "2"
+              },
+              {
+                "id": "T_H_0033",
+                "text": "3"
+              },
+              {
+                "id": "T_H_0034",
+                "text": "4"
+              },
+              {
+                "id": "T_H_0035",
+                "text": "5"
+              },
+              {
+                "id": "T_H_0036",
+                "text": "6"
+              },
+              {
+                "id": "T_H_0037",
+                "text": "7"
+              },
+              {
+                "id": "T_H_0038",
+                "text": "8"
+              },
+              {
+                "id": "T_H_0039",
+                "text": "9"
+              },
+              {
+                "id": "T_H_0030",
+                "text": "0"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {
+                "id": "T_H_Q",
+                "text": "ㄲ",
+                "hint": "Q"
+              },
+              {
+                "id": "T_H_W",
+                "text": "ㅡ",
+                "hint": "W"
+              },
+              {
+                "id": "T_H_E",
+                "text": "ㅕ",
+                "hint": "E"
+              },
+              {
+                "id": "T_H_R",
+                "text": "ㄸ",
+                "hint": "R"
+              },
+              {
+                "id": "T_H_T",
+                "text": "ㅌ",
+                "hint": "T"
+              },
+              {
+                "id": "T_H_Y",
+                "text": "Y·",
+                "hint": "Y",
+                "sp": 2
+              },
+              {
+                "id": "T_H_U",
+                "text": "ㅠ",
+                "hint": "U"
+              },
+              {
+                "id": "T_H_I",
+                "text": "ㅣ",
+                "hint": "I"
+              },
+              {
+                "id": "T_H_O",
+                "text": "ㅛ",
+                "hint": "O"
+              },
+              {
+                "id": "T_H_P",
+                "text": "ㅍ",
+                "hint": "P"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {
+                "id": "T_H_A",
+                "text": "ㅑ",
+                "hint": "A",
+                "pad": 50
+              },
+              {
+                "id": "T_H_S",
+                "text": "ㅅ",
+                "hint": "S"
+              },
+              {
+                "id": "T_H_D",
+                "text": "ㄷ",
+                "hint": "D"
+              },
+              {
+                "id": "T_H_F",
+                "text": "ㅃ",
+                "hint": "F"
+              },
+              {
+                "id": "T_H_G",
+                "text": "ㄱ",
+                "hint": "G"
+              },
+              {
+                "id": "T_H_H",
+                "text": "ㅎ",
+                "hint": "H"
+              },
+              {
+                "id": "T_H_J",
+                "text": "ㅈ",
+                "hint": "J"
+              },
+              {
+                "id": "T_H_K",
+                "text": "ㅋ",
+                "hint": "K"
+              },
+              {
+                "id": "T_H_L",
+                "text": "ㄹ",
+                "hint": "L"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {
+                "id": "T_H_SHIFT",
+                "text": "*Shift*",
+                "sp": 1,
+                "width": 150
+              },
+              {
+                "id": "T_H_Z",
+                "text": "ㅉ",
+                "hint": "Z"
+              },
+              {
+                "id": "T_H_X",
+                "text": "ㅆ",
+                "hint": "X"
+              },
+              {
+                "id": "T_H_C",
+                "text": "ㅊ",
+                "hint": "C"
+              },
+              {
+                "id": "T_H_V",
+                "text": "ㅇ",
+                "hint": "V"
+              },
+              {
+                "id": "T_H_B",
+                "text": "ㅂ",
+                "hint": "B"
+              },
+              {
+                "id": "T_H_N",
+                "text": "ㄴ",
+                "hint": "N"
+              },
+              {
+                "id": "T_H_M",
+                "text": "ㅁ",
+                "hint": "M"
+              },
+              {
+                "id": "K_BKSP",
+                "text": "*BkSp*",
+                "sp": 1,
+                "width": 150
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "key": [
+              {
+                "id": "T_H_0060",
+                "text": "`"
+              },
+              {
+                "id": "T_H_002D",
+                "text": "-"
+              },
+              {
+                "id": "T_H_003D",
+                "text": "="
+              },
+              {
+                "id": "T_H_005B",
+                "text": "["
+              },
+              {
+                "id": "T_H_005D",
+                "text": "]"
+              },
+              {
+                "id": "T_H_005C",
+                "text": "\\"
+              },
+              {
+                "id": "T_H_003B",
+                "text": ";"
+              },
+              {
+                "id": "T_H_0027",
+                "text": "'"
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "key": [
+              {
+                "id": "K_LOPT",
+                "text": "*Menu*",
+                "sp": 1,
+                "width": 85
+              },
+              {
+                "id": "T_ENGLISH",
+                "text": "ABC",
+                "sp": 1,
+                "width": 120
+              },
+              {
+                "id": "T_H_002C",
+                "text": ","
+              },
+              {
+                "id": "K_SPACE",
+                "text": "한글",
+                "width": 280
+              },
+              {
+                "id": "T_H_002E",
+                "text": "."
+              },
+              {
+                "id": "T_H_002F",
+                "text": "/"
+              },
+              {
+                "id": "K_ENTER",
+                "text": "*Enter*",
+                "sp": 1,
+                "width": 120
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hangulshift",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {
+                "id": "T_H_0021",
+                "text": "!"
+              },
+              {
+                "id": "T_H_0040",
+                "text": "@"
+              },
+              {
+                "id": "T_H_0023",
+                "text": "#"
+              },
+              {
+                "id": "T_H_0024",
+                "text": "$"
+              },
+              {
+                "id": "T_H_0025",
+                "text": "%"
+              },
+              {
+                "id": "T_H_005E",
+                "text": "^"
+              },
+              {
+                "id": "T_H_0026",
+                "text": "&"
+              },
+              {
+                "id": "T_H_002A",
+                "text": "*"
+              },
+              {
+                "id": "T_H_0028",
+                "text": "("
+              },
+              {
+                "id": "T_H_0029",
+                "text": ")"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {
+                "id": "T_H_Q",
+                "text": "ㄲ",
+                "hint": "Q"
+              },
+              {
+                "id": "T_H_W",
+                "text": "ㅡ",
+                "hint": "W"
+              },
+              {
+                "id": "T_H_E",
+                "text": "ㅓ",
+                "hint": "E"
+              },
+              {
+                "id": "T_H_R",
+                "text": "ㄸ",
+                "hint": "R"
+              },
+              {
+                "id": "T_H_T",
+                "text": "ㅌ",
+                "hint": "T"
+              },
+              {
+                "id": "T_H_Y",
+                "text": "Y",
+                "hint": "Y",
+                "sp": 8
+              },
+              {
+                "id": "T_H_U",
+                "text": "ㅜ",
+                "hint": "U"
+              },
+              {
+                "id": "T_H_I",
+                "text": "ㅣ",
+                "hint": "I"
+              },
+              {
+                "id": "T_H_O",
+                "text": "ㅗ",
+                "hint": "O"
+              },
+              {
+                "id": "T_H_P",
+                "text": "ㅍ",
+                "hint": "P"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {
+                "id": "T_H_A",
+                "text": "ㅏ",
+                "hint": "A",
+                "pad": 50
+              },
+              {
+                "id": "T_H_S",
+                "text": "ㅅ",
+                "hint": "S"
+              },
+              {
+                "id": "T_H_D",
+                "text": "ㄷ",
+                "hint": "D"
+              },
+              {
+                "id": "T_H_F",
+                "text": "ㅃ",
+                "hint": "F"
+              },
+              {
+                "id": "T_H_G",
+                "text": "ㄱ",
+                "hint": "G"
+              },
+              {
+                "id": "T_H_H",
+                "text": "ㅎ",
+                "hint": "H"
+              },
+              {
+                "id": "T_H_J",
+                "text": "ㅈ",
+                "hint": "J"
+              },
+              {
+                "id": "T_H_K",
+                "text": "ㅋ",
+                "hint": "K"
+              },
+              {
+                "id": "T_H_L",
+                "text": "ㄹ",
+                "hint": "L"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {
+                "id": "T_H_UNSHIFT",
+                "text": "*Shifted*",
+                "sp": 2,
+                "width": 150
+              },
+              {
+                "id": "T_H_Z",
+                "text": "ㅉ",
+                "hint": "Z"
+              },
+              {
+                "id": "T_H_X",
+                "text": "ㅆ",
+                "hint": "X"
+              },
+              {
+                "id": "T_H_C",
+                "text": "ㅊ",
+                "hint": "C"
+              },
+              {
+                "id": "T_H_V",
+                "text": "ㅇ",
+                "hint": "V"
+              },
+              {
+                "id": "T_H_B",
+                "text": "ㅂ",
+                "hint": "B"
+              },
+              {
+                "id": "T_H_N",
+                "text": "ㄴ",
+                "hint": "N"
+              },
+              {
+                "id": "T_H_M",
+                "text": "ㅁ",
+                "hint": "M"
+              },
+              {
+                "id": "K_BKSP",
+                "text": "*BkSp*",
+                "sp": 1,
+                "width": 150
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "key": [
+              {
+                "id": "T_H_007E",
+                "text": "~"
+              },
+              {
+                "id": "T_H_005F",
+                "text": "_"
+              },
+              {
+                "id": "T_H_002B",
+                "text": "+"
+              },
+              {
+                "id": "T_H_007B",
+                "text": "{"
+              },
+              {
+                "id": "T_H_007D",
+                "text": "}"
+              },
+              {
+                "id": "T_H_007C",
+                "text": "|"
+              },
+              {
+                "id": "T_H_003A",
+                "text": ":"
+              },
+              {
+                "id": "T_H_0022",
+                "text": "\""
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "key": [
+              {
+                "id": "K_LOPT",
+                "text": "*Menu*",
+                "sp": 1,
+                "width": 85
+              },
+              {
+                "id": "T_ENGLISH",
+                "text": "ABC",
+                "sp": 1,
+                "width": 120
+              },
+              {
+                "id": "T_H_003C",
+                "text": "<"
+              },
+              {
+                "id": "K_SPACE",
+                "text": "한글",
+                "width": 280
+              },
+              {
+                "id": "T_H_003E",
+                "text": ">"
+              },
+              {
+                "id": "T_H_003F",
+                "text": "?"
+              },
+              {
+                "id": "K_ENTER",
+                "text": "*Enter*",
+                "sp": 1,
+                "width": 120
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {
+                "id": "T_E_0031",
+                "text": "1"
+              },
+              {
+                "id": "T_E_0032",
+                "text": "2"
+              },
+              {
+                "id": "T_E_0033",
+                "text": "3"
+              },
+              {
+                "id": "T_E_0034",
+                "text": "4"
+              },
+              {
+                "id": "T_E_0035",
+                "text": "5"
+              },
+              {
+                "id": "T_E_0036",
+                "text": "6"
+              },
+              {
+                "id": "T_E_0037",
+                "text": "7"
+              },
+              {
+                "id": "T_E_0038",
+                "text": "8"
+              },
+              {
+                "id": "T_E_0039",
+                "text": "9"
+              },
+              {
+                "id": "T_E_0030",
+                "text": "0"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {
+                "id": "T_E_Q",
+                "text": "q"
+              },
+              {
+                "id": "T_E_W",
+                "text": "w"
+              },
+              {
+                "id": "T_E_E",
+                "text": "e"
+              },
+              {
+                "id": "T_E_R",
+                "text": "r"
+              },
+              {
+                "id": "T_E_T",
+                "text": "t"
+              },
+              {
+                "id": "T_E_Y",
+                "text": "y"
+              },
+              {
+                "id": "T_E_U",
+                "text": "u"
+              },
+              {
+                "id": "T_E_I",
+                "text": "i"
+              },
+              {
+                "id": "T_E_O",
+                "text": "o"
+              },
+              {
+                "id": "T_E_P",
+                "text": "p"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {
+                "id": "T_E_A",
+                "text": "a",
+                "pad": 50
+              },
+              {
+                "id": "T_E_S",
+                "text": "s"
+              },
+              {
+                "id": "T_E_D",
+                "text": "d"
+              },
+              {
+                "id": "T_E_F",
+                "text": "f"
+              },
+              {
+                "id": "T_E_G",
+                "text": "g"
+              },
+              {
+                "id": "T_E_H",
+                "text": "h"
+              },
+              {
+                "id": "T_E_J",
+                "text": "j"
+              },
+              {
+                "id": "T_E_K",
+                "text": "k"
+              },
+              {
+                "id": "T_E_L",
+                "text": "l"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {
+                "id": "T_E_SHIFT",
+                "text": "*Shift*",
+                "sp": 1,
+                "width": 150
+              },
+              {
+                "id": "T_E_Z",
+                "text": "z"
+              },
+              {
+                "id": "T_E_X",
+                "text": "x"
+              },
+              {
+                "id": "T_E_C",
+                "text": "c"
+              },
+              {
+                "id": "T_E_V",
+                "text": "v"
+              },
+              {
+                "id": "T_E_B",
+                "text": "b"
+              },
+              {
+                "id": "T_E_N",
+                "text": "n"
+              },
+              {
+                "id": "T_E_M",
+                "text": "m"
+              },
+              {
+                "id": "K_BKSP",
+                "text": "*BkSp*",
+                "sp": 1,
+                "width": 150
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "key": [
+              {
+                "id": "T_E_0060",
+                "text": "`"
+              },
+              {
+                "id": "T_E_002D",
+                "text": "-"
+              },
+              {
+                "id": "T_E_003D",
+                "text": "="
+              },
+              {
+                "id": "T_E_005B",
+                "text": "["
+              },
+              {
+                "id": "T_E_005D",
+                "text": "]"
+              },
+              {
+                "id": "T_E_005C",
+                "text": "\\"
+              },
+              {
+                "id": "T_E_003B",
+                "text": ";"
+              },
+              {
+                "id": "T_E_0027",
+                "text": "'"
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "key": [
+              {
+                "id": "K_LOPT",
+                "text": "*Menu*",
+                "sp": 1,
+                "width": 85
+              },
+              {
+                "id": "T_HANGUL",
+                "text": "한글",
+                "sp": 1,
+                "width": 120
+              },
+              {
+                "id": "T_E_002C",
+                "text": ","
+              },
+              {
+                "id": "K_SPACE",
+                "text": "English",
+                "width": 280
+              },
+              {
+                "id": "T_E_002E",
+                "text": "."
+              },
+              {
+                "id": "T_E_002F",
+                "text": "/"
+              },
+              {
+                "id": "K_ENTER",
+                "text": "*Enter*",
+                "sp": 1,
+                "width": 120
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "englishshift",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {
+                "id": "T_E_0021",
+                "text": "!"
+              },
+              {
+                "id": "T_E_0040",
+                "text": "@"
+              },
+              {
+                "id": "T_E_0023",
+                "text": "#"
+              },
+              {
+                "id": "T_E_0024",
+                "text": "$"
+              },
+              {
+                "id": "T_E_0025",
+                "text": "%"
+              },
+              {
+                "id": "T_E_005E",
+                "text": "^"
+              },
+              {
+                "id": "T_E_0026",
+                "text": "&"
+              },
+              {
+                "id": "T_E_002A",
+                "text": "*"
+              },
+              {
+                "id": "T_E_0028",
+                "text": "("
+              },
+              {
+                "id": "T_E_0029",
+                "text": ")"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {
+                "id": "T_U_Q",
+                "text": "Q"
+              },
+              {
+                "id": "T_U_W",
+                "text": "W"
+              },
+              {
+                "id": "T_U_E",
+                "text": "E"
+              },
+              {
+                "id": "T_U_R",
+                "text": "R"
+              },
+              {
+                "id": "T_U_T",
+                "text": "T"
+              },
+              {
+                "id": "T_U_Y",
+                "text": "Y"
+              },
+              {
+                "id": "T_U_U",
+                "text": "U"
+              },
+              {
+                "id": "T_U_I",
+                "text": "I"
+              },
+              {
+                "id": "T_U_O",
+                "text": "O"
+              },
+              {
+                "id": "T_U_P",
+                "text": "P"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {
+                "id": "T_U_A",
+                "text": "A",
+                "pad": 50
+              },
+              {
+                "id": "T_U_S",
+                "text": "S"
+              },
+              {
+                "id": "T_U_D",
+                "text": "D"
+              },
+              {
+                "id": "T_U_F",
+                "text": "F"
+              },
+              {
+                "id": "T_U_G",
+                "text": "G"
+              },
+              {
+                "id": "T_U_H",
+                "text": "H"
+              },
+              {
+                "id": "T_U_J",
+                "text": "J"
+              },
+              {
+                "id": "T_U_K",
+                "text": "K"
+              },
+              {
+                "id": "T_U_L",
+                "text": "L"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {
+                "id": "T_E_UNSHIFT",
+                "text": "*Shifted*",
+                "sp": 2,
+                "width": 150
+              },
+              {
+                "id": "T_U_Z",
+                "text": "Z"
+              },
+              {
+                "id": "T_U_X",
+                "text": "X"
+              },
+              {
+                "id": "T_U_C",
+                "text": "C"
+              },
+              {
+                "id": "T_U_V",
+                "text": "V"
+              },
+              {
+                "id": "T_U_B",
+                "text": "B"
+              },
+              {
+                "id": "T_U_N",
+                "text": "N"
+              },
+              {
+                "id": "T_U_M",
+                "text": "M"
+              },
+              {
+                "id": "K_BKSP",
+                "text": "*BkSp*",
+                "sp": 1,
+                "width": 150
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "key": [
+              {
+                "id": "T_E_007E",
+                "text": "~"
+              },
+              {
+                "id": "T_E_005F",
+                "text": "_"
+              },
+              {
+                "id": "T_E_002B",
+                "text": "+"
+              },
+              {
+                "id": "T_E_007B",
+                "text": "{"
+              },
+              {
+                "id": "T_E_007D",
+                "text": "}"
+              },
+              {
+                "id": "T_E_007C",
+                "text": "|"
+              },
+              {
+                "id": "T_E_003A",
+                "text": ":"
+              },
+              {
+                "id": "T_E_0022",
+                "text": "\""
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "key": [
+              {
+                "id": "K_LOPT",
+                "text": "*Menu*",
+                "sp": 1,
+                "width": 85
+              },
+              {
+                "id": "T_HANGUL",
+                "text": "한글",
+                "sp": 1,
+                "width": 120
+              },
+              {
+                "id": "T_E_003C",
+                "text": "<"
+              },
+              {
+                "id": "K_SPACE",
+                "text": "English",
+                "width": 280
+              },
+              {
+                "id": "T_E_003E",
+                "text": ">"
+              },
+              {
+                "id": "T_E_003F",
+                "text": "?"
+              },
+              {
+                "id": "K_ENTER",
+                "text": "*Enter*",
+                "sp": 1,
+                "width": 120
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tablet": {
+    "displayUnderlying": false,
+    "layer": [
+      {
+        "id": "default",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {
+                "id": "T_H_0031",
+                "text": "1"
+              },
+              {
+                "id": "T_H_0032",
+                "text": "2"
+              },
+              {
+                "id": "T_H_0033",
+                "text": "3"
+              },
+              {
+                "id": "T_H_0034",
+                "text": "4"
+              },
+              {
+                "id": "T_H_0035",
+                "text": "5"
+              },
+              {
+                "id": "T_H_0036",
+                "text": "6"
+              },
+              {
+                "id": "T_H_0037",
+                "text": "7"
+              },
+              {
+                "id": "T_H_0038",
+                "text": "8"
+              },
+              {
+                "id": "T_H_0039",
+                "text": "9"
+              },
+              {
+                "id": "T_H_0030",
+                "text": "0"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {
+                "id": "T_H_Q",
+                "text": "ㄲ",
+                "hint": "Q"
+              },
+              {
+                "id": "T_H_W",
+                "text": "ㅡ",
+                "hint": "W"
+              },
+              {
+                "id": "T_H_E",
+                "text": "ㅓ",
+                "hint": "E"
+              },
+              {
+                "id": "T_H_R",
+                "text": "ㄸ",
+                "hint": "R"
+              },
+              {
+                "id": "T_H_T",
+                "text": "ㅌ",
+                "hint": "T"
+              },
+              {
+                "id": "T_H_Y",
+                "text": "Y",
+                "hint": "Y",
+                "sp": 8
+              },
+              {
+                "id": "T_H_U",
+                "text": "ㅜ",
+                "hint": "U"
+              },
+              {
+                "id": "T_H_I",
+                "text": "ㅣ",
+                "hint": "I"
+              },
+              {
+                "id": "T_H_O",
+                "text": "ㅗ",
+                "hint": "O"
+              },
+              {
+                "id": "T_H_P",
+                "text": "ㅍ",
+                "hint": "P"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {
+                "id": "T_H_A",
+                "text": "ㅏ",
+                "hint": "A",
+                "pad": 50
+              },
+              {
+                "id": "T_H_S",
+                "text": "ㅅ",
+                "hint": "S"
+              },
+              {
+                "id": "T_H_D",
+                "text": "ㄷ",
+                "hint": "D"
+              },
+              {
+                "id": "T_H_F",
+                "text": "ㅃ",
+                "hint": "F"
+              },
+              {
+                "id": "T_H_G",
+                "text": "ㄱ",
+                "hint": "G"
+              },
+              {
+                "id": "T_H_H",
+                "text": "ㅎ",
+                "hint": "H"
+              },
+              {
+                "id": "T_H_J",
+                "text": "ㅈ",
+                "hint": "J"
+              },
+              {
+                "id": "T_H_K",
+                "text": "ㅋ",
+                "hint": "K"
+              },
+              {
+                "id": "T_H_L",
+                "text": "ㄹ",
+                "hint": "L"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {
+                "id": "T_H_SHIFT",
+                "text": "*Shift*",
+                "sp": 1,
+                "width": 150
+              },
+              {
+                "id": "T_H_Z",
+                "text": "ㅉ",
+                "hint": "Z"
+              },
+              {
+                "id": "T_H_X",
+                "text": "ㅆ",
+                "hint": "X"
+              },
+              {
+                "id": "T_H_C",
+                "text": "ㅊ",
+                "hint": "C"
+              },
+              {
+                "id": "T_H_V",
+                "text": "ㅇ",
+                "hint": "V"
+              },
+              {
+                "id": "T_H_B",
+                "text": "ㅂ",
+                "hint": "B"
+              },
+              {
+                "id": "T_H_N",
+                "text": "ㄴ",
+                "hint": "N"
+              },
+              {
+                "id": "T_H_M",
+                "text": "ㅁ",
+                "hint": "M"
+              },
+              {
+                "id": "K_BKSP",
+                "text": "*BkSp*",
+                "sp": 1,
+                "width": 150
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "key": [
+              {
+                "id": "T_H_0060",
+                "text": "`"
+              },
+              {
+                "id": "T_H_002D",
+                "text": "-"
+              },
+              {
+                "id": "T_H_003D",
+                "text": "="
+              },
+              {
+                "id": "T_H_005B",
+                "text": "["
+              },
+              {
+                "id": "T_H_005D",
+                "text": "]"
+              },
+              {
+                "id": "T_H_005C",
+                "text": "\\"
+              },
+              {
+                "id": "T_H_003B",
+                "text": ";"
+              },
+              {
+                "id": "T_H_0027",
+                "text": "'"
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "key": [
+              {
+                "id": "K_LOPT",
+                "text": "*Menu*",
+                "sp": 1,
+                "width": 85
+              },
+              {
+                "id": "T_ENGLISH",
+                "text": "ABC",
+                "sp": 1,
+                "width": 120
+              },
+              {
+                "id": "T_H_002C",
+                "text": ","
+              },
+              {
+                "id": "K_SPACE",
+                "text": "한글",
+                "width": 280
+              },
+              {
+                "id": "T_H_002E",
+                "text": "."
+              },
+              {
+                "id": "T_H_002F",
+                "text": "/"
+              },
+              {
+                "id": "K_ENTER",
+                "text": "*Enter*",
+                "sp": 1,
+                "width": 120
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "yglide",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {
+                "id": "T_H_0031",
+                "text": "1"
+              },
+              {
+                "id": "T_H_0032",
+                "text": "2"
+              },
+              {
+                "id": "T_H_0033",
+                "text": "3"
+              },
+              {
+                "id": "T_H_0034",
+                "text": "4"
+              },
+              {
+                "id": "T_H_0035",
+                "text": "5"
+              },
+              {
+                "id": "T_H_0036",
+                "text": "6"
+              },
+              {
+                "id": "T_H_0037",
+                "text": "7"
+              },
+              {
+                "id": "T_H_0038",
+                "text": "8"
+              },
+              {
+                "id": "T_H_0039",
+                "text": "9"
+              },
+              {
+                "id": "T_H_0030",
+                "text": "0"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {
+                "id": "T_H_Q",
+                "text": "ㄲ",
+                "hint": "Q"
+              },
+              {
+                "id": "T_H_W",
+                "text": "ㅡ",
+                "hint": "W"
+              },
+              {
+                "id": "T_H_E",
+                "text": "ㅕ",
+                "hint": "E"
+              },
+              {
+                "id": "T_H_R",
+                "text": "ㄸ",
+                "hint": "R"
+              },
+              {
+                "id": "T_H_T",
+                "text": "ㅌ",
+                "hint": "T"
+              },
+              {
+                "id": "T_H_Y",
+                "text": "Y·",
+                "hint": "Y",
+                "sp": 2
+              },
+              {
+                "id": "T_H_U",
+                "text": "ㅠ",
+                "hint": "U"
+              },
+              {
+                "id": "T_H_I",
+                "text": "ㅣ",
+                "hint": "I"
+              },
+              {
+                "id": "T_H_O",
+                "text": "ㅛ",
+                "hint": "O"
+              },
+              {
+                "id": "T_H_P",
+                "text": "ㅍ",
+                "hint": "P"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {
+                "id": "T_H_A",
+                "text": "ㅑ",
+                "hint": "A",
+                "pad": 50
+              },
+              {
+                "id": "T_H_S",
+                "text": "ㅅ",
+                "hint": "S"
+              },
+              {
+                "id": "T_H_D",
+                "text": "ㄷ",
+                "hint": "D"
+              },
+              {
+                "id": "T_H_F",
+                "text": "ㅃ",
+                "hint": "F"
+              },
+              {
+                "id": "T_H_G",
+                "text": "ㄱ",
+                "hint": "G"
+              },
+              {
+                "id": "T_H_H",
+                "text": "ㅎ",
+                "hint": "H"
+              },
+              {
+                "id": "T_H_J",
+                "text": "ㅈ",
+                "hint": "J"
+              },
+              {
+                "id": "T_H_K",
+                "text": "ㅋ",
+                "hint": "K"
+              },
+              {
+                "id": "T_H_L",
+                "text": "ㄹ",
+                "hint": "L"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {
+                "id": "T_H_SHIFT",
+                "text": "*Shift*",
+                "sp": 1,
+                "width": 150
+              },
+              {
+                "id": "T_H_Z",
+                "text": "ㅉ",
+                "hint": "Z"
+              },
+              {
+                "id": "T_H_X",
+                "text": "ㅆ",
+                "hint": "X"
+              },
+              {
+                "id": "T_H_C",
+                "text": "ㅊ",
+                "hint": "C"
+              },
+              {
+                "id": "T_H_V",
+                "text": "ㅇ",
+                "hint": "V"
+              },
+              {
+                "id": "T_H_B",
+                "text": "ㅂ",
+                "hint": "B"
+              },
+              {
+                "id": "T_H_N",
+                "text": "ㄴ",
+                "hint": "N"
+              },
+              {
+                "id": "T_H_M",
+                "text": "ㅁ",
+                "hint": "M"
+              },
+              {
+                "id": "K_BKSP",
+                "text": "*BkSp*",
+                "sp": 1,
+                "width": 150
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "key": [
+              {
+                "id": "T_H_0060",
+                "text": "`"
+              },
+              {
+                "id": "T_H_002D",
+                "text": "-"
+              },
+              {
+                "id": "T_H_003D",
+                "text": "="
+              },
+              {
+                "id": "T_H_005B",
+                "text": "["
+              },
+              {
+                "id": "T_H_005D",
+                "text": "]"
+              },
+              {
+                "id": "T_H_005C",
+                "text": "\\"
+              },
+              {
+                "id": "T_H_003B",
+                "text": ";"
+              },
+              {
+                "id": "T_H_0027",
+                "text": "'"
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "key": [
+              {
+                "id": "K_LOPT",
+                "text": "*Menu*",
+                "sp": 1,
+                "width": 85
+              },
+              {
+                "id": "T_ENGLISH",
+                "text": "ABC",
+                "sp": 1,
+                "width": 120
+              },
+              {
+                "id": "T_H_002C",
+                "text": ","
+              },
+              {
+                "id": "K_SPACE",
+                "text": "한글",
+                "width": 280
+              },
+              {
+                "id": "T_H_002E",
+                "text": "."
+              },
+              {
+                "id": "T_H_002F",
+                "text": "/"
+              },
+              {
+                "id": "K_ENTER",
+                "text": "*Enter*",
+                "sp": 1,
+                "width": 120
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hangulshift",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {
+                "id": "T_H_0021",
+                "text": "!"
+              },
+              {
+                "id": "T_H_0040",
+                "text": "@"
+              },
+              {
+                "id": "T_H_0023",
+                "text": "#"
+              },
+              {
+                "id": "T_H_0024",
+                "text": "$"
+              },
+              {
+                "id": "T_H_0025",
+                "text": "%"
+              },
+              {
+                "id": "T_H_005E",
+                "text": "^"
+              },
+              {
+                "id": "T_H_0026",
+                "text": "&"
+              },
+              {
+                "id": "T_H_002A",
+                "text": "*"
+              },
+              {
+                "id": "T_H_0028",
+                "text": "("
+              },
+              {
+                "id": "T_H_0029",
+                "text": ")"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {
+                "id": "T_H_Q",
+                "text": "ㄲ",
+                "hint": "Q"
+              },
+              {
+                "id": "T_H_W",
+                "text": "ㅡ",
+                "hint": "W"
+              },
+              {
+                "id": "T_H_E",
+                "text": "ㅓ",
+                "hint": "E"
+              },
+              {
+                "id": "T_H_R",
+                "text": "ㄸ",
+                "hint": "R"
+              },
+              {
+                "id": "T_H_T",
+                "text": "ㅌ",
+                "hint": "T"
+              },
+              {
+                "id": "T_H_Y",
+                "text": "Y",
+                "hint": "Y",
+                "sp": 8
+              },
+              {
+                "id": "T_H_U",
+                "text": "ㅜ",
+                "hint": "U"
+              },
+              {
+                "id": "T_H_I",
+                "text": "ㅣ",
+                "hint": "I"
+              },
+              {
+                "id": "T_H_O",
+                "text": "ㅗ",
+                "hint": "O"
+              },
+              {
+                "id": "T_H_P",
+                "text": "ㅍ",
+                "hint": "P"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {
+                "id": "T_H_A",
+                "text": "ㅏ",
+                "hint": "A",
+                "pad": 50
+              },
+              {
+                "id": "T_H_S",
+                "text": "ㅅ",
+                "hint": "S"
+              },
+              {
+                "id": "T_H_D",
+                "text": "ㄷ",
+                "hint": "D"
+              },
+              {
+                "id": "T_H_F",
+                "text": "ㅃ",
+                "hint": "F"
+              },
+              {
+                "id": "T_H_G",
+                "text": "ㄱ",
+                "hint": "G"
+              },
+              {
+                "id": "T_H_H",
+                "text": "ㅎ",
+                "hint": "H"
+              },
+              {
+                "id": "T_H_J",
+                "text": "ㅈ",
+                "hint": "J"
+              },
+              {
+                "id": "T_H_K",
+                "text": "ㅋ",
+                "hint": "K"
+              },
+              {
+                "id": "T_H_L",
+                "text": "ㄹ",
+                "hint": "L"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {
+                "id": "T_H_UNSHIFT",
+                "text": "*Shifted*",
+                "sp": 2,
+                "width": 150
+              },
+              {
+                "id": "T_H_Z",
+                "text": "ㅉ",
+                "hint": "Z"
+              },
+              {
+                "id": "T_H_X",
+                "text": "ㅆ",
+                "hint": "X"
+              },
+              {
+                "id": "T_H_C",
+                "text": "ㅊ",
+                "hint": "C"
+              },
+              {
+                "id": "T_H_V",
+                "text": "ㅇ",
+                "hint": "V"
+              },
+              {
+                "id": "T_H_B",
+                "text": "ㅂ",
+                "hint": "B"
+              },
+              {
+                "id": "T_H_N",
+                "text": "ㄴ",
+                "hint": "N"
+              },
+              {
+                "id": "T_H_M",
+                "text": "ㅁ",
+                "hint": "M"
+              },
+              {
+                "id": "K_BKSP",
+                "text": "*BkSp*",
+                "sp": 1,
+                "width": 150
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "key": [
+              {
+                "id": "T_H_007E",
+                "text": "~"
+              },
+              {
+                "id": "T_H_005F",
+                "text": "_"
+              },
+              {
+                "id": "T_H_002B",
+                "text": "+"
+              },
+              {
+                "id": "T_H_007B",
+                "text": "{"
+              },
+              {
+                "id": "T_H_007D",
+                "text": "}"
+              },
+              {
+                "id": "T_H_007C",
+                "text": "|"
+              },
+              {
+                "id": "T_H_003A",
+                "text": ":"
+              },
+              {
+                "id": "T_H_0022",
+                "text": "\""
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "key": [
+              {
+                "id": "K_LOPT",
+                "text": "*Menu*",
+                "sp": 1,
+                "width": 85
+              },
+              {
+                "id": "T_ENGLISH",
+                "text": "ABC",
+                "sp": 1,
+                "width": 120
+              },
+              {
+                "id": "T_H_003C",
+                "text": "<"
+              },
+              {
+                "id": "K_SPACE",
+                "text": "한글",
+                "width": 280
+              },
+              {
+                "id": "T_H_003E",
+                "text": ">"
+              },
+              {
+                "id": "T_H_003F",
+                "text": "?"
+              },
+              {
+                "id": "K_ENTER",
+                "text": "*Enter*",
+                "sp": 1,
+                "width": 120
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {
+                "id": "T_E_0031",
+                "text": "1"
+              },
+              {
+                "id": "T_E_0032",
+                "text": "2"
+              },
+              {
+                "id": "T_E_0033",
+                "text": "3"
+              },
+              {
+                "id": "T_E_0034",
+                "text": "4"
+              },
+              {
+                "id": "T_E_0035",
+                "text": "5"
+              },
+              {
+                "id": "T_E_0036",
+                "text": "6"
+              },
+              {
+                "id": "T_E_0037",
+                "text": "7"
+              },
+              {
+                "id": "T_E_0038",
+                "text": "8"
+              },
+              {
+                "id": "T_E_0039",
+                "text": "9"
+              },
+              {
+                "id": "T_E_0030",
+                "text": "0"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {
+                "id": "T_E_Q",
+                "text": "q"
+              },
+              {
+                "id": "T_E_W",
+                "text": "w"
+              },
+              {
+                "id": "T_E_E",
+                "text": "e"
+              },
+              {
+                "id": "T_E_R",
+                "text": "r"
+              },
+              {
+                "id": "T_E_T",
+                "text": "t"
+              },
+              {
+                "id": "T_E_Y",
+                "text": "y"
+              },
+              {
+                "id": "T_E_U",
+                "text": "u"
+              },
+              {
+                "id": "T_E_I",
+                "text": "i"
+              },
+              {
+                "id": "T_E_O",
+                "text": "o"
+              },
+              {
+                "id": "T_E_P",
+                "text": "p"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {
+                "id": "T_E_A",
+                "text": "a",
+                "pad": 50
+              },
+              {
+                "id": "T_E_S",
+                "text": "s"
+              },
+              {
+                "id": "T_E_D",
+                "text": "d"
+              },
+              {
+                "id": "T_E_F",
+                "text": "f"
+              },
+              {
+                "id": "T_E_G",
+                "text": "g"
+              },
+              {
+                "id": "T_E_H",
+                "text": "h"
+              },
+              {
+                "id": "T_E_J",
+                "text": "j"
+              },
+              {
+                "id": "T_E_K",
+                "text": "k"
+              },
+              {
+                "id": "T_E_L",
+                "text": "l"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {
+                "id": "T_E_SHIFT",
+                "text": "*Shift*",
+                "sp": 1,
+                "width": 150
+              },
+              {
+                "id": "T_E_Z",
+                "text": "z"
+              },
+              {
+                "id": "T_E_X",
+                "text": "x"
+              },
+              {
+                "id": "T_E_C",
+                "text": "c"
+              },
+              {
+                "id": "T_E_V",
+                "text": "v"
+              },
+              {
+                "id": "T_E_B",
+                "text": "b"
+              },
+              {
+                "id": "T_E_N",
+                "text": "n"
+              },
+              {
+                "id": "T_E_M",
+                "text": "m"
+              },
+              {
+                "id": "K_BKSP",
+                "text": "*BkSp*",
+                "sp": 1,
+                "width": 150
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "key": [
+              {
+                "id": "T_E_0060",
+                "text": "`"
+              },
+              {
+                "id": "T_E_002D",
+                "text": "-"
+              },
+              {
+                "id": "T_E_003D",
+                "text": "="
+              },
+              {
+                "id": "T_E_005B",
+                "text": "["
+              },
+              {
+                "id": "T_E_005D",
+                "text": "]"
+              },
+              {
+                "id": "T_E_005C",
+                "text": "\\"
+              },
+              {
+                "id": "T_E_003B",
+                "text": ";"
+              },
+              {
+                "id": "T_E_0027",
+                "text": "'"
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "key": [
+              {
+                "id": "K_LOPT",
+                "text": "*Menu*",
+                "sp": 1,
+                "width": 85
+              },
+              {
+                "id": "T_HANGUL",
+                "text": "한글",
+                "sp": 1,
+                "width": 120
+              },
+              {
+                "id": "T_E_002C",
+                "text": ","
+              },
+              {
+                "id": "K_SPACE",
+                "text": "English",
+                "width": 280
+              },
+              {
+                "id": "T_E_002E",
+                "text": "."
+              },
+              {
+                "id": "T_E_002F",
+                "text": "/"
+              },
+              {
+                "id": "K_ENTER",
+                "text": "*Enter*",
+                "sp": 1,
+                "width": 120
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "englishshift",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {
+                "id": "T_E_0021",
+                "text": "!"
+              },
+              {
+                "id": "T_E_0040",
+                "text": "@"
+              },
+              {
+                "id": "T_E_0023",
+                "text": "#"
+              },
+              {
+                "id": "T_E_0024",
+                "text": "$"
+              },
+              {
+                "id": "T_E_0025",
+                "text": "%"
+              },
+              {
+                "id": "T_E_005E",
+                "text": "^"
+              },
+              {
+                "id": "T_E_0026",
+                "text": "&"
+              },
+              {
+                "id": "T_E_002A",
+                "text": "*"
+              },
+              {
+                "id": "T_E_0028",
+                "text": "("
+              },
+              {
+                "id": "T_E_0029",
+                "text": ")"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {
+                "id": "T_U_Q",
+                "text": "Q"
+              },
+              {
+                "id": "T_U_W",
+                "text": "W"
+              },
+              {
+                "id": "T_U_E",
+                "text": "E"
+              },
+              {
+                "id": "T_U_R",
+                "text": "R"
+              },
+              {
+                "id": "T_U_T",
+                "text": "T"
+              },
+              {
+                "id": "T_U_Y",
+                "text": "Y"
+              },
+              {
+                "id": "T_U_U",
+                "text": "U"
+              },
+              {
+                "id": "T_U_I",
+                "text": "I"
+              },
+              {
+                "id": "T_U_O",
+                "text": "O"
+              },
+              {
+                "id": "T_U_P",
+                "text": "P"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {
+                "id": "T_U_A",
+                "text": "A",
+                "pad": 50
+              },
+              {
+                "id": "T_U_S",
+                "text": "S"
+              },
+              {
+                "id": "T_U_D",
+                "text": "D"
+              },
+              {
+                "id": "T_U_F",
+                "text": "F"
+              },
+              {
+                "id": "T_U_G",
+                "text": "G"
+              },
+              {
+                "id": "T_U_H",
+                "text": "H"
+              },
+              {
+                "id": "T_U_J",
+                "text": "J"
+              },
+              {
+                "id": "T_U_K",
+                "text": "K"
+              },
+              {
+                "id": "T_U_L",
+                "text": "L"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {
+                "id": "T_E_UNSHIFT",
+                "text": "*Shifted*",
+                "sp": 2,
+                "width": 150
+              },
+              {
+                "id": "T_U_Z",
+                "text": "Z"
+              },
+              {
+                "id": "T_U_X",
+                "text": "X"
+              },
+              {
+                "id": "T_U_C",
+                "text": "C"
+              },
+              {
+                "id": "T_U_V",
+                "text": "V"
+              },
+              {
+                "id": "T_U_B",
+                "text": "B"
+              },
+              {
+                "id": "T_U_N",
+                "text": "N"
+              },
+              {
+                "id": "T_U_M",
+                "text": "M"
+              },
+              {
+                "id": "K_BKSP",
+                "text": "*BkSp*",
+                "sp": 1,
+                "width": 150
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "key": [
+              {
+                "id": "T_E_007E",
+                "text": "~"
+              },
+              {
+                "id": "T_E_005F",
+                "text": "_"
+              },
+              {
+                "id": "T_E_002B",
+                "text": "+"
+              },
+              {
+                "id": "T_E_007B",
+                "text": "{"
+              },
+              {
+                "id": "T_E_007D",
+                "text": "}"
+              },
+              {
+                "id": "T_E_007C",
+                "text": "|"
+              },
+              {
+                "id": "T_E_003A",
+                "text": ":"
+              },
+              {
+                "id": "T_E_0022",
+                "text": "\""
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "key": [
+              {
+                "id": "K_LOPT",
+                "text": "*Menu*",
+                "sp": 1,
+                "width": 85
+              },
+              {
+                "id": "T_HANGUL",
+                "text": "한글",
+                "sp": 1,
+                "width": 120
+              },
+              {
+                "id": "T_E_003C",
+                "text": "<"
+              },
+              {
+                "id": "K_SPACE",
+                "text": "English",
+                "width": 280
+              },
+              {
+                "id": "T_E_003E",
+                "text": ">"
+              },
+              {
+                "id": "T_E_003F",
+                "text": "?"
+              },
+              {
+                "id": "K_ENTER",
+                "text": "*Enter*",
+                "sp": 1,
+                "width": 120
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
